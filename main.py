@@ -30,7 +30,10 @@ def analyze_code(data: CodeData):
                 "Content-Type": "application/json"
             },
             json={
-      "model": "llama-3.1-8b-instant",
+      "model": "openai/gpt-oss-120b",
+
+
+
 
 
                 "messages": [
