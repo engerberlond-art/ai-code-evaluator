@@ -6,7 +6,7 @@ A FastAPI-based code review service powered by Groq (`openai/gpt-oss-120b`) that
 - **Code Analysis (`POST /analyze`)**: Evaluates code for bugs, edge cases, security/performance concerns, and improvements.
 
 - **Feedback Language Support**: Supports English (`en`) and Arabic (`ar`) review output.
-- **Interactive API Docs**: Built-in Swagger UI available at `/docs`.
+- **Interactive API Docs**: Built-in Swagger UI available at https://ai-code-evaluator-x5s0.onrender.com/docs
 
 ## Setup & Run
 
